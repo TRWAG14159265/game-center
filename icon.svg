@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="74%">
+      <stop offset="0%" stop-color="#2c1d68"/>
+      <stop offset="100%" stop-color="#090b1d"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="50%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="44" y="44" width="424" height="424" rx="88" fill="none" stroke="url(#ring)" stroke-width="10" opacity="0.7"/>
+  <!-- Stylized Neon Arcade Controller -->
+  <path d="M158,200 H354 C394,200 422,232 426,274 L434,334 C438,366 410,390 380,378 L330,350 H182 L132,378 C102,390 74,366 78,334 L86,274 C90,232 118,200 158,200 Z" fill="url(#pad)" stroke="#f8fafc" stroke-width="8" stroke-linejoin="round"/>
+  <!-- D-pad -->
+  <rect x="136" y="264" width="64" height="22" rx="7" fill="#ffffff"/>
+  <rect x="157" y="243" width="22" height="64" rx="7" fill="#ffffff"/>
+  <!-- Action Buttons -->
+  <circle cx="348" cy="252" r="14" fill="#fde047"/>
+  <circle cx="378" cy="276" r="14" fill="#4ade80"/>
+  <circle cx="318" cy="276" r="14" fill="#67e8f9"/>
+  <circle cx="348" cy="300" r="14" fill="#fda4af"/>
+  <!-- Top sparkle star -->
+  <path d="M256,102 L266,132 L296,142 L266,152 L256,182 L246,152 L216,142 L246,132 Z" fill="#fde047"/>
+</svg>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Game Center" />
+  <meta name="theme-color" content="#090b1d" />
+  <title>Game Center</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="hub-shell">
+    <!-- Hero Header -->
+    <header class="hero">
+      <div class="hero-top">
+        <div class="hero-badge">GAME CENTER</div>
+        <button id="btnRandom" class="random-btn" type="button">🎲 隨機開玩</button>
+      </div>
+      <h1>Game Center</h1>
+      <p class="hero-sub">9 款專屬 iPhone 觸控精選小遊戲・自動同步各款最高紀錄</p>
+    </header>
+
+    <!-- Category Filter Chips -->
+    <nav id="filterBar" class="filter-bar" aria-label="遊戲分類">
+      <button class="chip active" type="button" data-cat="all">✨ 全部 (9)</button>
+      <button class="chip" type="button" data-cat="fav">❤️ 最愛</button>
+      <button class="chip" type="button" data-cat="puzzle">💎 消除益智</button>
+      <button class="chip" type="button" data-cat="action">🎯 射擊動作</button>
+      <button class="chip" type="button" data-cat="casual">☝️ 單指休閒</button>
+      <button class="chip" type="button" data-cat="rhythm">🥁 節奏音樂</button>
+    </nav>
+
+    <!-- Recent Played Strip (shown once user plays at least 1 game) -->
+    <section id="recentSection" class="recent-section hidden">
+      <div class="section-title">最近遊玩</div>
+      <div id="recentRow" class="recent-row"></div>
+    </section>
+
+    <!-- Main 9-Game Showcase Grid -->
+    <main>
+      <div id="gameGrid" class="game-grid"></div>
+      <div id="emptyFav" class="empty-state hidden">
+        尚未收藏最愛遊戲，點擊卡片右上角 🤍 即可加入！
+      </div>
+    </main>
+
+    <footer class="hub-footer">
+      <span>點卡片直接開啟・隨時可一鍵返回大廳</span>
+    </footer>
+  </div>
+
+  <!-- Built-in Full-Screen Game Stage (lets iPhone PWA users return to Hub cleanly!) -->
+  <div id="playerModal" class="player-modal hidden" role="dialog" aria-modal="true">
+    <div class="player-bar">
+      <button id="btnBackHub" class="back-btn" type="button">‹ 返回大廳</button>
+      <div id="playerTitle" class="player-title">遊戲名稱</div>
+      <a id="btnOpenDirect" class="direct-btn" href="#" target="_blank" rel="noopener" title="在新分頁直接開啟">↗ 獨立開</a>
+    </div>
+    <iframe
+      id="gameFrame"
+      class="game-frame"
+      src="about:blank"
+      title="遊戲畫面"
+      allow="autoplay; fullscreen; gamepad"
+    ></iframe>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
