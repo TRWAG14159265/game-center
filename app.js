@@ -135,6 +135,33 @@
       readBest() {
         return Number(localStorage.getItem('prism_stack_best_v1') || 0);
       }
+    },
+    {
+      slug: 'pencil-sort',
+      title: '彩色鉛筆分類',
+      en: 'Pencil Sort',
+      emoji: '✏️',
+      desc: '療癒彩鉛歸類・無限關卡＋撤銷與加筆架',
+      cat: 'puzzle',
+      glow: 'rgba(251, 191, 36, 0.34)',
+      iconBg: 'linear-gradient(135deg, #f59e0b, #f43f5e, #38bdf8)',
+      prefix: 'LV.',
+      readBest() {
+        return Number(localStorage.getItem('pencil_sort_best_level_v1') || 0);
+      }
+    },
+    {
+      slug: 'block-blast',
+      title: 'Block Blast!',
+      en: 'Block Blast!',
+      emoji: '🧩',
+      desc: '8×8 拖曳方塊拼圖・十字爆破與全清大獎',
+      cat: 'puzzle',
+      glow: 'rgba(56, 189, 248, 0.36)',
+      iconBg: 'linear-gradient(135deg, #f43f5e, #facc15, #38bdf8)',
+      readBest() {
+        return Number(localStorage.getItem('block_blast_best_v1') || 0);
+      }
     }
   ];
 
@@ -250,7 +277,7 @@
       card.style.setProperty('--icon-bg', g.iconBg);
 
       const bestText = best > 0
-        ? `🏆 ${best.toLocaleString()}${g.unit ? ` ${g.unit}` : ''}`
+        ? `🏆 ${g.prefix || ''}${best.toLocaleString()}${g.unit ? ` ${g.unit}` : ''}`
         : '尚無紀錄';
 
       card.innerHTML = `
