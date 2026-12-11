@@ -162,6 +162,19 @@
       readBest() {
         return Number(localStorage.getItem('block_blast_best_v1') || 0);
       }
+    },
+    {
+      slug: 'neon-tunnel-3d',
+      title: '3D 霓虹隧道',
+      en: 'Neon Tunnel 3D',
+      emoji: '🚀',
+      desc: 'WebGL GPU 真 3D 隧道・360° 繞壁與超光速護盾',
+      cat: 'action',
+      glow: 'rgba(103, 232, 249, 0.42)',
+      iconBg: 'linear-gradient(135deg, #06b6d4, #8b5cf6, #ec4899)',
+      readBest() {
+        return Number(localStorage.getItem('neon_tunnel_3d_best_v1') || 0);
+      }
     }
   ];
 
