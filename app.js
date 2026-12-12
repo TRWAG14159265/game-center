@@ -226,6 +226,7 @@
   const recentSection = document.getElementById('recentSection');
   const recentRow = document.getElementById('recentRow');
   const btnRandom = document.getElementById('btnRandom');
+  const btnRefresh = document.getElementById('btnRefresh');
 
   const playerModal = document.getElementById('playerModal');
   const btnBackHub = document.getElementById('btnBackHub');
@@ -373,6 +374,12 @@
     const pick = GAMES[Math.floor(Math.random() * GAMES.length)];
     openGame(pick);
   });
+
+  if (btnRefresh) {
+    btnRefresh.addEventListener('click', () => {
+      window.location.replace(`${window.location.pathname}?t=${Date.now()}`);
+    });
+  }
 
   btnBackHub.addEventListener('click', () => closePlayer(false));
 

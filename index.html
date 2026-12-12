@@ -12,7 +12,7 @@
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" href="./icon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="./icon.svg" />
-  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./style.css?v=15" />
 </head>
 <body>
   <div class="hub-shell">
@@ -20,7 +20,10 @@
     <header class="hero">
       <div class="hero-top">
         <div class="hero-badge">GAME CENTER</div>
-        <button id="btnRandom" class="random-btn" type="button">🎲 隨機開玩</button>
+        <div class="hero-actions">
+          <button id="btnRefresh" class="refresh-btn" type="button" title="重新整理最新遊戲列表" aria-label="重新整理">🔄</button>
+          <button id="btnRandom" class="random-btn" type="button">🎲 隨機開玩</button>
+        </div>
       </div>
       <h1>Game Center</h1>
       <p class="hero-sub">15 款專屬 iPhone 觸控精選小遊戲・自動同步各款最高紀錄</p>
@@ -71,6 +74,6 @@
     ></iframe>
   </div>
 
-  <script src="./app.js"></script>
+  <script src="./app.js?v=15"></script>
 </body>
 </html>
