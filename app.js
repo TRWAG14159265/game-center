@@ -175,6 +175,47 @@
       readBest() {
         return Number(localStorage.getItem('neon_tunnel_3d_best_v1') || 0);
       }
+    },
+    {
+      slug: 'hexa-sort',
+      title: '六角排序',
+      en: 'Hexa Sort',
+      emoji: '⬡',
+      desc: '2.5D 蜂巢 ASMR 翻飛合併・滿 10 片連鎖消除',
+      cat: 'puzzle',
+      glow: 'rgba(253, 224, 71, 0.36)',
+      iconBg: 'linear-gradient(135deg, #38bdf8, #a855f7, #fde047)',
+      prefix: 'LV.',
+      readBest() {
+        return Number(localStorage.getItem('hexa_sort_best_level_v1') || 0);
+      }
+    },
+    {
+      slug: 'helix-jump',
+      title: '螺旋跳躍 3D',
+      en: 'Helix Jump 3D',
+      emoji: '🌀',
+      desc: 'WebGL 真 3D 螺旋塔・單指旋轉與火球爆破',
+      cat: 'casual',
+      glow: 'rgba(251, 146, 60, 0.42)',
+      iconBg: 'linear-gradient(135deg, #f59e0b, #f43f5e, #6366f1)',
+      readBest() {
+        return Number(localStorage.getItem('helix_jump_best_v1') || 0);
+      }
+    },
+    {
+      slug: 'city-bloxx',
+      title: '摩天蓋大樓',
+      en: 'City Bloxx',
+      emoji: '🏙️',
+      desc: '吊車擺盪精準堆疊・無盡高塔＋5×5 城市規劃',
+      cat: 'casual',
+      glow: 'rgba(56, 189, 248, 0.40)',
+      iconBg: 'linear-gradient(135deg, #2563eb, #f43f5e, #facc15)',
+      unit: '人',
+      readBest() {
+        return Number(localStorage.getItem('city_bloxx_best_v1') || 0);
+      }
     }
   ];
 

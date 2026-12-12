@@ -1,6 +1,6 @@
 # Game Center
 
-統一收錄 12 款已發布於 GitHub Pages 的 iPhone 觸控小遊戲入口網站：
+統一收錄 15 款已發布於 GitHub Pages 的 iPhone 觸控小遊戲入口網站：
 
 1. 💎 寶石迷陣（`bejeweled-web`）
 2. 🍉 合成大西瓜（`suika-game`）
@@ -14,6 +14,9 @@
 10. ✏️ 彩色鉛筆分類（`pencil-sort`）
 11. 🧩 Block Blast!（`block-blast`）
 12. 🚀 3D 霓虹隧道（`neon-tunnel-3d`）
+13. ⬡ 六角排序（`hexa-sort`）
+14. 🌀 螺旋跳躍 3D（`helix-jump`）
+15. 🏙️ 摩天蓋大樓（`city-bloxx`）
 
 ## 特色
 - **免改原有專案**：直接串接 9 個獨立 GitHub Pages 網址。
