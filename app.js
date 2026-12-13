@@ -286,6 +286,20 @@
       readBest() {
         return Number(localStorage.getItem('flow_free_best_level_v1') || 0);
       }
+    },
+    {
+      slug: 'idiom-wordle',
+      title: '成語猜猜樂',
+      en: 'Idiom Wordle',
+      emoji: '📜',
+      desc: '繁中四字成語 Wordle・綠黃灰＋注音線索與每日一題',
+      cat: 'puzzle',
+      glow: 'rgba(234, 179, 8, 0.40)',
+      iconBg: 'linear-gradient(135deg, #b91c1c, #d97706, #16a34a)',
+      unit: '連勝',
+      readBest() {
+        return Number(localStorage.getItem('idiom_wordle_best_streak_v1') || 0);
+      }
     }
   ];
 
