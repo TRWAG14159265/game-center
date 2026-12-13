@@ -216,6 +216,76 @@
       readBest() {
         return Number(localStorage.getItem('city_bloxx_best_v1') || 0);
       }
+    },
+    {
+      slug: 'peg-solitaire',
+      title: '孔明棋',
+      en: 'Peg Solitaire',
+      emoji: '🪵',
+      desc: '兩百年經典單人棋・木盤玻璃珠與 4 種盤面',
+      cat: 'puzzle',
+      glow: 'rgba(217, 119, 6, 0.38)',
+      iconBg: 'linear-gradient(135deg, #b45309, #0284c7, #f59e0b)',
+      unit: '勝',
+      readBest() {
+        return Number(localStorage.getItem('peg_solitaire_wins_v1') || 0);
+      }
+    },
+    {
+      slug: 'parking-jam',
+      title: '停車場移車',
+      en: 'Parking Jam',
+      emoji: '🚗',
+      desc: '6×6 華容道移車脫困・最短路徑提示與無限關',
+      cat: 'puzzle',
+      glow: 'rgba(239, 68, 68, 0.38)',
+      iconBg: 'linear-gradient(135deg, #ef4444, #f97316, #38bdf8)',
+      prefix: 'LV.',
+      readBest() {
+        return Number(localStorage.getItem('parking_jam_best_level_v1') || 0);
+      }
+    },
+    {
+      slug: 'lights-out',
+      title: '霓虹熄燈',
+      en: 'Lights Out',
+      emoji: '💡',
+      desc: '經典十字翻轉邏輯・保證有解與即時提示',
+      cat: 'puzzle',
+      glow: 'rgba(56, 189, 248, 0.42)',
+      iconBg: 'linear-gradient(135deg, #06b6d4, #6366f1, #fde047)',
+      prefix: 'LV.',
+      readBest() {
+        return Number(localStorage.getItem('lights_out_best_level_v1') || 0);
+      }
+    },
+    {
+      slug: 'sokoban-web',
+      title: '經典推箱子',
+      en: 'Sokoban',
+      emoji: '📦',
+      desc: '20 道倉庫番空間推理・滑動＋方向鍵雙控',
+      cat: 'puzzle',
+      glow: 'rgba(245, 158, 11, 0.38)',
+      iconBg: 'linear-gradient(135deg, #d97706, #10b981, #3b82f6)',
+      prefix: 'LV.',
+      readBest() {
+        return Number(localStorage.getItem('sokoban_best_level_v1') || 0);
+      }
+    },
+    {
+      slug: 'flow-free',
+      title: '彩色連線',
+      en: 'Flow Free',
+      emoji: '🌈',
+      desc: '一筆畫不交叉連線・填滿 100% 盤面無限關',
+      cat: 'puzzle',
+      glow: 'rgba(192, 132, 252, 0.40)',
+      iconBg: 'linear-gradient(135deg, #ef4444, #facc15, #38bdf8)',
+      prefix: 'LV.',
+      readBest() {
+        return Number(localStorage.getItem('flow_free_best_level_v1') || 0);
+      }
     }
   ];
 
