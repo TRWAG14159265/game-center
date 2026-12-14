@@ -300,6 +300,20 @@
       readBest() {
         return Number(localStorage.getItem('idiom_wordle_best_streak_v1') || 0);
       }
+    },
+    {
+      slug: 'tank-battle',
+      title: '彈道坦克競技場',
+      en: 'Tank Battle',
+      emoji: '🛡️',
+      desc: '多段反彈彈道對決・雙邊獨立難度、隨機戰場與 Xbox 搖桿',
+      cat: 'action',
+      glow: 'rgba(255, 90, 54, 0.42)',
+      iconBg: 'linear-gradient(135deg, #ff5a36, #f59e0b, #38bdf8)',
+      unit: '勝',
+      readBest() {
+        return Number(localStorage.getItem('tank_battle_wins_v1') || 0);
+      }
     }
   ];
 
