@@ -289,14 +289,14 @@
     },
     {
       slug: 'idiom-wordle',
-      title: '成語猜猜樂',
-      en: 'Idiom Wordle',
+      title: '成語接龍填字',
+      en: 'Idiom Crossword',
       emoji: '📜',
-      desc: '繁中四字成語 Wordle・綠黃灰＋注音線索與每日一題',
+      desc: '縱橫成語填字盤・點選下方候選字輕鬆接龍闖關',
       cat: 'puzzle',
       glow: 'rgba(234, 179, 8, 0.40)',
       iconBg: 'linear-gradient(135deg, #b91c1c, #d97706, #16a34a)',
-      unit: '連勝',
+      prefix: 'LV.',
       readBest() {
         return Number(localStorage.getItem('idiom_wordle_best_streak_v1') || 0);
       }
