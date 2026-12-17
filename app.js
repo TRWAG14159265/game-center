@@ -314,6 +314,47 @@
       readBest() {
         return Number(localStorage.getItem('tank_battle_wins_v1') || 0);
       }
+    },
+    {
+      slug: 'ballz-bounce',
+      title: '百球狂彈消方塊',
+      en: 'Ballz Bounce',
+      emoji: '🔮',
+      desc: '開局50球舒壓狂彈＋經典模式・雷射與炸彈連鎖',
+      cat: 'casual',
+      glow: 'rgba(103, 232, 249, 0.42)',
+      iconBg: 'linear-gradient(135deg, #06b6d4, #8b5cf6, #ec4899)',
+      unit: '回',
+      readBest() {
+        return Number(localStorage.getItem('ballz_bounce_best_v1') || 0);
+      }
+    },
+    {
+      slug: 'bullet-hell',
+      title: '霓虹彈幕英雄',
+      en: 'Bullet Hell Heroes',
+      emoji: '⚡',
+      desc: '5大關卡×5大Boss・8級超武火力、擦彈充能與全屏消彈',
+      cat: 'action',
+      glow: 'rgba(244, 63, 94, 0.44)',
+      iconBg: 'linear-gradient(135deg, #f43f5e, #8b5cf6, #38bdf8)',
+      readBest() {
+        return Number(localStorage.getItem('bullet_hell_best_v1') || 0);
+      }
+    },
+    {
+      slug: 'neon-survivors',
+      title: '霓虹倖存者',
+      en: 'Neon Survivors',
+      emoji: '⚔️',
+      desc: '單指走位全自動割草・6大神裝超進化與無盡怪海',
+      cat: 'action',
+      glow: 'rgba(74, 222, 128, 0.42)',
+      iconBg: 'linear-gradient(135deg, #10b981, #38bdf8, #f43f5e)',
+      unit: '殺',
+      readBest() {
+        return Number(localStorage.getItem('neon_survivors_best_kills_v1') || 0);
+      }
     }
   ];
 
